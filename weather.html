@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zero error Weather</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+
+    <div class="container">
+      <nav>
+        <div class="logo">ZERO ERROR</div>
+
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search city..." />
+          <button id="searchBtn">Search</button>
+        </div>
+      </nav>
+
+      <!-- HERO -->
+
+      <section class="hero">
+        <div class="hero-left">
+          <h2 class="city" id="city">Nairobi</h2>
+          <p class="date" id="date">Loading date...</p>
+
+          <div class="temp" id="temp">24°</div>
+          <div class="condition" id="condition">Cloudy</div>
+        </div>
+
+        <div class="hero-right">
+          <div class="detail-card">
+            <h4>Humidity</h4>
+            <p id="humidity">80%</p>
+          </div>
+
+          <div class="detail-card">
+            <h4>Wind</h4>
+            <p id="wind">12 km/h</p>
+          </div>
+
+          <div class="detail-card">
+            <h4>UV Index</h4>
+            <p id="uv">5</p>
+          </div>
+
+          <div class="detail-card">
+            <h4>Feels Like</h4>
+            <p id="feels">22°</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOURLY -->
+
+      <h2 class="section-title">Hourly Forecast</h2>
+
+      <div class="hourly-container" id="hourlyContainer"></div>
+
+      <!-- 7 DAYS -->
+
+      <h2 class="section-title">7 Day Forecast</h2>
+
+      <div class="forecast-grid" id="forecastGrid"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
